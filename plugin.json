@@ -1,0 +1,18 @@
+{
+  "name": "monipix-video-generator",
+  "displayName": "Monipix AI Video Generator",
+  "version": "1.0.0",
+  "description": "Generate short text-to-video and image-to-video clips with Monipix.",
+  "author": {
+    "name": "Monipix",
+    "url": "https://monipix.com"
+  },
+  "homepage": "https://monipix.com/tools/text-to-video",
+  "repository": "https://github.com/arkyu2077/monipix-video-generator-skill",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Turn my product photo into a 5-second 9:16 video ad with a smooth hero reveal (show quote first)",
+    "Create a 6-second 480p landscape video of ocean waves hitting volcanic rocks at sunrise using Grok Imagine",
+    "Open Monipix Video Studio to explore presets, models, and my recent videos"
+  ]
+}
