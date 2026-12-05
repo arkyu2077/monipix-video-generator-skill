@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "monipix-video-generator": {
+    "api": {
       "serverUrl": "https://video-generator.plugins.monipix.com/mcp"
     }
   }

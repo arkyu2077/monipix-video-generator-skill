@@ -1,6 +1,6 @@
 {
   "name": "monipix-video-generator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Generate short text-to-video and image-to-video clips with Monipix.",
   "contextFileName": "rules/GEMINI.md",
   "mcpServers": {
